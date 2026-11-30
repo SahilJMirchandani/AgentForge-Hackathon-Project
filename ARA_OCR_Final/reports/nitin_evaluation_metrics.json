@@ -1,0 +1,519 @@
+{
+  "generated_at": "2026-11-30T16:24:32.141460",
+  "owner": "Nitin & Vedant (Stage 2 Comparative Evaluation)",
+  "eval_dataset": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\data\\eval_test_set",
+  "classes": [
+    "CASTE_CERTIFICATE",
+    "CASTE_VALIDITY_CERTIFICATE",
+    "CASTE_VALIDITY_RECEIPT",
+    "PROFORMA_O",
+    "LEAVING_CERTIFICATE",
+    "UNKNOWN_OUT_OF_SCOPE"
+  ],
+  "phase1_metrics": {
+    "total": 36,
+    "correct": 33,
+    "accuracy": 91.67,
+    "macro_f1": 91.11,
+    "weighted_f1": 91.11,
+    "per_class": {
+      "CASTE_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "CASTE_VALIDITY_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "CASTE_VALIDITY_RECEIPT": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "PROFORMA_O": {
+        "precision": 100.0,
+        "recall": 50.0,
+        "f1": 66.67,
+        "support": 6
+      },
+      "LEAVING_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "UNKNOWN_OUT_OF_SCOPE": {
+        "precision": 66.67,
+        "recall": 100.0,
+        "f1": 80.0,
+        "support": 6
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "phase2_metrics": {
+    "total": 36,
+    "correct": 36,
+    "accuracy": 100.0,
+    "macro_f1": 100.0,
+    "weighted_f1": 100.0,
+    "per_class": {
+      "CASTE_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "CASTE_VALIDITY_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "CASTE_VALIDITY_RECEIPT": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "PROFORMA_O": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "LEAVING_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      },
+      "UNKNOWN_OUT_OF_SCOPE": {
+        "precision": 100.0,
+        "recall": 100.0,
+        "f1": 100.0,
+        "support": 6
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "csv_exports_verified": {
+    "cvc": {
+      "file": "reports/sample_exports/ARA_CVC_Sample.csv",
+      "rows": 6
+    },
+    "lc": {
+      "file": "reports/sample_exports/ARA_LC_Sample.csv",
+      "rows": 6
+    },
+    "proforma_o": {
+      "file": "reports/sample_exports/ARA_ProformaO_Sample.csv",
+      "rows": 6
+    },
+    "caste_cert": {
+      "file": "reports/sample_exports/ARA_CasteCert_Sample.csv",
+      "rows": 6
+    },
+    "cvr": {
+      "file": "reports/sample_exports/ARA_CVR_Sample.csv",
+      "rows": 6
+    },
+    "master": {
+      "file": "reports/sample_exports/ARA_Master_Dossier_Sample.csv",
+      "rows": 36
+    }
+  },
+  "details": [
+    {
+      "file": "EVAL_CC_01_Form7.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CC_02_Marathi.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CC_03_Form8.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CC_04_Bilingual.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CC_05_Tahsildar.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CC_06_DyCollector.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "phase1_pred": "CASTE_CERTIFICATE",
+      "phase2_pred": "CASTE_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_01_Pune.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_02_Marathi.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_03_Form15.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_04_Amravati.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_05_Solapur.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVC_06_Bilingual.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "phase1_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_pred": "CASTE_VALIDITY_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_01_Pune.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_02_Marathi.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_03_Acknowledgement.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_04_Nashik.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_05_Thane.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_CVR_06_Latur.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "phase1_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_pred": "CASTE_VALIDITY_RECEIPT",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_01_Sindhi_CAP.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_02_Marathi_Dashes.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "PROFORMA_O",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_03_Hindi.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "PROFORMA_O",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_04_Punjabi.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_05_Jain_Religious.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "PROFORMA_O",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_PRO_06_Marathi_Linguistic.pdf",
+      "true_class": "PROFORMA_O",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "PROFORMA_O",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_01_HSC.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_02_Marathi_Pramanpatra.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_03_Marathi_JrCollege.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_04_TransferCert.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_05_Bilingual.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_LC_06_CollegeLeaving.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "phase1_pred": "LEAVING_CERTIFICATE",
+      "phase2_pred": "LEAVING_CERTIFICATE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_01_NCL.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_02_GapAffidavit.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_03_Income.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_04_Domicile.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_05_CAP_Allotment.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    },
+    {
+      "file": "EVAL_OOS_06_Marksheet.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "phase1_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_pred": "UNKNOWN_OUT_OF_SCOPE",
+      "phase2_conf": 0.98,
+      "missing_fields": []
+    }
+  ]
+}

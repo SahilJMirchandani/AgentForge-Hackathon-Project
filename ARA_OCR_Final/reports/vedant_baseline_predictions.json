@@ -1,0 +1,579 @@
+{
+  "generated_at": "2026-11-30T16:24:31.741774",
+  "owner": "Vedant (Classification Model Analysis)",
+  "architecture": {
+    "classes": [
+      "CASTE_CERTIFICATE",
+      "CASTE_VALIDITY_CERTIFICATE",
+      "CASTE_VALIDITY_RECEIPT",
+      "PROFORMA_O",
+      "LEAVING_CERTIFICATE",
+      "UNKNOWN_OUT_OF_SCOPE"
+    ],
+    "neural_weights_loaded": false,
+    "model_loaded": false,
+    "confidence_threshold": 0.55,
+    "weights_dir": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\models\\layoutxlm"
+  },
+  "phase1_benchmark_summary": {
+    "run_id": 4,
+    "name": "Extended Cosine Schedule (LR 3.5e-5)",
+    "hyperparameters": {
+      "name": "Extended Cosine Schedule (LR 3.5e-5)",
+      "learning_rate": 3.5e-05,
+      "weight_decay": 0.02,
+      "epochs": 8,
+      "batch_size": 4,
+      "use_class_weights": true,
+      "scheduler": "cosine"
+    },
+    "composite_score": 81.85,
+    "best_accuracy": 88.27,
+    "best_weighted_f1": 87.9,
+    "best_macro_f1": 67.75,
+    "ood_f1": 84.71,
+    "training_time_seconds": 749.6,
+    "per_class_metrics": {
+      "CASTE_CERTIFICATE": {
+        "precision": 66.67,
+        "recall": 46.15,
+        "f1": 54.55,
+        "support": 13
+      },
+      "CASTE_VALIDITY_CERTIFICATE": {
+        "precision": 100.0,
+        "recall": 97.48,
+        "f1": 98.72,
+        "support": 119
+      },
+      "CASTE_VALIDITY_RECEIPT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "PROFORMA_O": {
+        "precision": 85.37,
+        "recall": 81.4,
+        "f1": 83.33,
+        "support": 43
+      },
+      "LEAVING_CERTIFICATE": {
+        "precision": 82.76,
+        "recall": 87.8,
+        "f1": 85.21,
+        "support": 82
+      },
+      "UNKNOWN_OUT_OF_SCOPE": {
+        "precision": 81.82,
+        "recall": 87.8,
+        "f1": 84.71,
+        "support": 82
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        116,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        35,
+        5,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        72,
+        7
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        5,
+        72
+      ]
+    ],
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1041,
+        "train_acc": 62.36,
+        "test_loss": 0.7679,
+        "test_acc": 68.33,
+        "macro_f1": 42.0,
+        "weighted_f1": 67.17
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.9064,
+        "train_acc": 69.76,
+        "test_loss": 0.8694,
+        "test_acc": 70.97,
+        "macro_f1": 47.27,
+        "weighted_f1": 70.19
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.746,
+        "train_acc": 74.15,
+        "test_loss": 0.6957,
+        "test_acc": 76.54,
+        "macro_f1": 50.46,
+        "weighted_f1": 74.62
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.5021,
+        "train_acc": 82.94,
+        "test_loss": 0.6458,
+        "test_acc": 80.65,
+        "macro_f1": 60.19,
+        "weighted_f1": 79.83
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3537,
+        "train_acc": 90.21,
+        "test_loss": 0.4176,
+        "test_acc": 87.68,
+        "macro_f1": 68.47,
+        "weighted_f1": 87.29
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.1707,
+        "train_acc": 95.36,
+        "test_loss": 0.4219,
+        "test_acc": 87.1,
+        "macro_f1": 67.35,
+        "weighted_f1": 86.65
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0839,
+        "train_acc": 99.12,
+        "test_loss": 0.4139,
+        "test_acc": 88.27,
+        "macro_f1": 67.75,
+        "weighted_f1": 87.9
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0549,
+        "train_acc": 99.62,
+        "test_loss": 0.4183,
+        "test_acc": 87.98,
+        "macro_f1": 67.47,
+        "weighted_f1": 87.55
+      }
+    ],
+    "checkpoint_dir": "models\\experiments\\run_4"
+  },
+  "eval_predictions_summary": {
+    "dataset": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\data\\eval_test_set",
+    "total": 36,
+    "correct": 36,
+    "accuracy_pct": 100.0,
+    "misclassifications": []
+  },
+  "files_modified_or_integrated": [
+    "backend/app/services/classifier.py",
+    "backend/app/services/field_extractor.py",
+    "backend/app/services/csv_service.py",
+    "backend/app/services/validation_service.py",
+    "backend/app/services/language.py",
+    "backend/app/api/phase2.py",
+    "scripts/consolidate_datasets.py",
+    "scripts/train_classifier.py"
+  ],
+  "predictions": [
+    {
+      "file": "EVAL_CC_01_Form7.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CC_02_Marathi.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CC_03_Form8.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CC_04_Bilingual.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CC_05_Tahsildar.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CC_06_DyCollector.pdf",
+      "true_class": "CASTE_CERTIFICATE",
+      "predicted_class": "CASTE_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_01_Pune.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_02_Marathi.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_03_Form15.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_04_Amravati.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_05_Solapur.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVC_06_Bilingual.pdf",
+      "true_class": "CASTE_VALIDITY_CERTIFICATE",
+      "predicted_class": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_01_Pune.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_02_Marathi.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_03_Acknowledgement.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_04_Nashik.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_05_Thane.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_CVR_06_Latur.pdf",
+      "true_class": "CASTE_VALIDITY_RECEIPT",
+      "predicted_class": "CASTE_VALIDITY_RECEIPT",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "CASTE_VALIDITY_RECEIPT",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_01_Sindhi_CAP.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_02_Marathi_Dashes.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_03_Hindi.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_04_Punjabi.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_05_Jain_Religious.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_PRO_06_Marathi_Linguistic.pdf",
+      "true_class": "PROFORMA_O",
+      "predicted_class": "PROFORMA_O",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "PROFORMA_O",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_01_HSC.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_02_Marathi_Pramanpatra.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_03_Marathi_JrCollege.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_04_TransferCert.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_05_Bilingual.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_LC_06_CollegeLeaving.pdf",
+      "true_class": "LEAVING_CERTIFICATE",
+      "predicted_class": "LEAVING_CERTIFICATE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "LEAVING_CERTIFICATE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_01_NCL.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_02_GapAffidavit.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_03_Income.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_04_Domicile.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_05_CAP_Allotment.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    },
+    {
+      "file": "EVAL_OOS_06_Marksheet.pdf",
+      "true_class": "UNKNOWN_OUT_OF_SCOPE",
+      "predicted_class": "UNKNOWN_OUT_OF_SCOPE",
+      "confidence": 0.98,
+      "raw_confidence": 0.0,
+      "rule_applied": "OUT_OF_SCOPE",
+      "confidence_label": "98.0% (Statutory Rule Engine \u2014 Lightweight Mode)",
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "default_paddle_version": "3.3.0",
+  "paddle_versions": {
+    "3.3.0": {
+      "cuda_builds": {
+        "11.8": {
+          "tag": "cu118",
+          "index_url": "https://www.paddlepaddle.org.cn/packages/stable/cu118/"
+        },
+        "12.6": {
+          "tag": "cu126",
+          "index_url": "https://www.paddlepaddle.org.cn/packages/stable/cu126/"
+        },
+        "12.9": {
+          "tag": "cu129",
+          "index_url": "https://www.paddlepaddle.org.cn/packages/stable/cu129/"
+        },
+        "13.0": {
+          "tag": "cu130",
+          "index_url": "https://www.paddlepaddle.org.cn/packages/stable/cu130/"
+        }
+      }
+    }
+  },
+  "pytorch_versions": {
+    "default_version": "2.4.0",
+    "cuda_builds": {
+      "11.8": {
+        "tag": "cu118",
+        "index_url": "https://download.pytorch.org/whl/cu118"
+      },
+      "12.1": {
+        "tag": "cu121",
+        "index_url": "https://download.pytorch.org/whl/cu121"
+      },
+      "12.4": {
+        "tag": "cu124",
+        "index_url": "https://download.pytorch.org/whl/cu124"
+      },
+      "12.6": {
+        "tag": "cu126",
+        "index_url": "https://download.pytorch.org/whl/cu126"
+      }
+    }
+  }
+}

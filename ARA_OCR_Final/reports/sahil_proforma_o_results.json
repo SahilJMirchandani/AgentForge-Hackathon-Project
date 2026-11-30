@@ -1,0 +1,152 @@
+{
+  "generated_at": "2026-11-30T16:24:31.783111",
+  "owner": "Sahil (Proforma-O Dataset & Classification Analysis)",
+  "total_samples": 9,
+  "phase1_correct": 6,
+  "phase2_correct": 9,
+  "template_distribution": {
+    "English | Linguistic Minority": 5,
+    "Marathi | Religious Minority": 2,
+    "English | Religious Minority": 1,
+    "Marathi + English | Linguistic Minority": 1
+  },
+  "confusion_cases": [
+    {
+      "file": "EVAL_PRO_01_Sindhi_CAP.pdf",
+      "phase1_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "reason": "Phase I dropped CAP-header Proforma-O or missed hyphen/quote/Marathi variant"
+    },
+    {
+      "file": "EVAL_PRO_04_Punjabi.pdf",
+      "phase1_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "reason": "Phase I dropped CAP-header Proforma-O or missed hyphen/quote/Marathi variant"
+    },
+    {
+      "file": "EVAL_PRO_06_Marathi_Linguistic.pdf",
+      "phase1_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "reason": "Phase I dropped CAP-header Proforma-O or missed hyphen/quote/Marathi variant"
+    }
+  ],
+  "samples": [
+    {
+      "split": "data/demo",
+      "file": "DEMO_PRO_01_Sindhi.pdf",
+      "token_count": 36,
+      "language": "English",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Sindhi",
+      "extracted_candidate": "Mansha Kumar Kithani",
+      "missing_fields": []
+    },
+    {
+      "split": "data/demo",
+      "file": "DEMO_PRO_02_Marathi.pdf",
+      "token_count": 34,
+      "language": "Marathi",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Religious Minority",
+      "extracted_community": "Muslim",
+      "extracted_candidate": "\u0905\u0930\u092e\u093e\u0928 \u092b\u0930\u0940\u0926 \u0916\u093e\u0928",
+      "missing_fields": []
+    },
+    {
+      "split": "data/demo",
+      "file": "DEMO_PRO_03_Gujarati.pdf",
+      "token_count": 37,
+      "language": "English",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Gujarati",
+      "extracted_candidate": "Hetvi Nitin Shah",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_01_Sindhi_CAP.pdf",
+      "token_count": 42,
+      "language": "English",
+      "phase1_rule_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Sindhi",
+      "extracted_candidate": "Karan Kailash Chandwani",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_02_Marathi_Dashes.pdf",
+      "token_count": 32,
+      "language": "Marathi",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Religious Minority",
+      "extracted_community": "Muslim",
+      "extracted_candidate": "\u091d\u094b\u092f\u093e \u0907\u092e\u094d\u0930\u093e\u0928 \u0936\u0947\u0916",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_03_Hindi.pdf",
+      "token_count": 41,
+      "language": "English",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Hindi",
+      "extracted_candidate": "Ananya Rajesh Verma",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_04_Punjabi.pdf",
+      "token_count": 34,
+      "language": "English",
+      "phase1_rule_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Punjabi",
+      "extracted_candidate": "Gurpreet Singh Gill",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_05_Jain_Religious.pdf",
+      "token_count": 34,
+      "language": "English",
+      "phase1_rule_matched": true,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Religious Minority",
+      "extracted_community": "Jain",
+      "extracted_candidate": "Yashvardhan Sanjay Jain",
+      "missing_fields": []
+    },
+    {
+      "split": "data/eval_test_set",
+      "file": "EVAL_PRO_06_Marathi_Linguistic.pdf",
+      "token_count": 27,
+      "language": "Marathi + English",
+      "phase1_rule_matched": false,
+      "phase2_predicted": "PROFORMA_O",
+      "phase2_confidence": 0.98,
+      "extracted_minority_type": "Linguistic Minority",
+      "extracted_community": "Gujarati",
+      "extracted_candidate": "\u0930\u094b\u0939\u0928 \u092e\u094b\u0939\u0928 \u092a\u091f\u0947\u0932",
+      "missing_fields": []
+    }
+  ]
+}

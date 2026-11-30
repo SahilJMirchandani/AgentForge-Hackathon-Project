@@ -1,0 +1,700 @@
+{
+  "benchmark_timestamp": "2026-09-10 16:34:50",
+  "compute_device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "total_dataset_size": 1138,
+  "train_samples": 797,
+  "test_samples": 341,
+  "classes": [
+    "CASTE_CERTIFICATE",
+    "CASTE_VALIDITY_CERTIFICATE",
+    "CASTE_VALIDITY_RECEIPT",
+    "PROFORMA_O",
+    "LEAVING_CERTIFICATE",
+    "UNKNOWN_OUT_OF_SCOPE"
+  ],
+  "experiments": [
+    {
+      "run_id": 4,
+      "name": "Extended Cosine Schedule (LR 3.5e-5)",
+      "hyperparameters": {
+        "name": "Extended Cosine Schedule (LR 3.5e-5)",
+        "learning_rate": 3.5e-05,
+        "weight_decay": 0.02,
+        "epochs": 8,
+        "batch_size": 4,
+        "use_class_weights": true,
+        "scheduler": "cosine"
+      },
+      "composite_score": 81.85,
+      "best_accuracy": 88.27,
+      "best_weighted_f1": 87.9,
+      "best_macro_f1": 67.75,
+      "ood_f1": 84.71,
+      "training_time_seconds": 749.6,
+      "per_class_metrics": {
+        "CASTE_CERTIFICATE": {
+          "precision": 66.67,
+          "recall": 46.15,
+          "f1": 54.55,
+          "support": 13
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "precision": 100.0,
+          "recall": 97.48,
+          "f1": 98.72,
+          "support": 119
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "PROFORMA_O": {
+          "precision": 85.37,
+          "recall": 81.4,
+          "f1": 83.33,
+          "support": 43
+        },
+        "LEAVING_CERTIFICATE": {
+          "precision": 82.76,
+          "recall": 87.8,
+          "f1": 85.21,
+          "support": 82
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "precision": 81.82,
+          "recall": 87.8,
+          "f1": 84.71,
+          "support": 82
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          116,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          35,
+          5,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          72,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          5,
+          72
+        ]
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.1041,
+          "train_acc": 62.36,
+          "test_loss": 0.7679,
+          "test_acc": 68.33,
+          "macro_f1": 42.0,
+          "weighted_f1": 67.17
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.9064,
+          "train_acc": 69.76,
+          "test_loss": 0.8694,
+          "test_acc": 70.97,
+          "macro_f1": 47.27,
+          "weighted_f1": 70.19
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.746,
+          "train_acc": 74.15,
+          "test_loss": 0.6957,
+          "test_acc": 76.54,
+          "macro_f1": 50.46,
+          "weighted_f1": 74.62
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5021,
+          "train_acc": 82.94,
+          "test_loss": 0.6458,
+          "test_acc": 80.65,
+          "macro_f1": 60.19,
+          "weighted_f1": 79.83
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3537,
+          "train_acc": 90.21,
+          "test_loss": 0.4176,
+          "test_acc": 87.68,
+          "macro_f1": 68.47,
+          "weighted_f1": 87.29
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.1707,
+          "train_acc": 95.36,
+          "test_loss": 0.4219,
+          "test_acc": 87.1,
+          "macro_f1": 67.35,
+          "weighted_f1": 86.65
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.0839,
+          "train_acc": 99.12,
+          "test_loss": 0.4139,
+          "test_acc": 88.27,
+          "macro_f1": 67.75,
+          "weighted_f1": 87.9
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.0549,
+          "train_acc": 99.62,
+          "test_loss": 0.4183,
+          "test_acc": 87.98,
+          "macro_f1": 67.47,
+          "weighted_f1": 87.55
+        }
+      ],
+      "checkpoint_dir": "models\\experiments\\run_4"
+    },
+    {
+      "run_id": 3,
+      "name": "Regularized Weighted (Dropout 0.15, LR 2e-5)",
+      "hyperparameters": {
+        "name": "Regularized Weighted (Dropout 0.15, LR 2e-5)",
+        "learning_rate": 2e-05,
+        "weight_decay": 0.03,
+        "dropout": 0.15,
+        "epochs": 6,
+        "batch_size": 4,
+        "use_class_weights": true,
+        "scheduler": "cosine"
+      },
+      "composite_score": 80.16,
+      "best_accuracy": 86.8,
+      "best_weighted_f1": 86.26,
+      "best_macro_f1": 65.92,
+      "ood_f1": 78.82,
+      "training_time_seconds": 596.0,
+      "per_class_metrics": {
+        "CASTE_CERTIFICATE": {
+          "precision": 71.43,
+          "recall": 38.46,
+          "f1": 50.0,
+          "support": 13
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "precision": 96.72,
+          "recall": 99.16,
+          "f1": 97.93,
+          "support": 119
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "PROFORMA_O": {
+          "precision": 80.0,
+          "recall": 83.72,
+          "f1": 81.82,
+          "support": 43
+        },
+        "LEAVING_CERTIFICATE": {
+          "precision": 88.61,
+          "recall": 85.37,
+          "f1": 86.96,
+          "support": 82
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "precision": 76.14,
+          "recall": 81.71,
+          "f1": 78.82,
+          "support": 82
+        }
+      },
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          2,
+          6
+        ],
+        [
+          0,
+          118,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          36,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          70,
+          10
+        ],
+        [
+          0,
+          2,
+          0,
+          9,
+          4,
+          67
+        ]
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0266,
+          "train_acc": 66.5,
+          "test_loss": 0.7778,
+          "test_acc": 70.97,
+          "macro_f1": 47.31,
+          "weighted_f1": 69.87
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7508,
+          "train_acc": 75.78,
+          "test_loss": 0.5645,
+          "test_acc": 82.4,
+          "macro_f1": 56.45,
+          "weighted_f1": 81.02
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.561,
+          "train_acc": 83.94,
+          "test_loss": 0.5301,
+          "test_acc": 85.34,
+          "macro_f1": 65.34,
+          "weighted_f1": 84.56
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3578,
+          "train_acc": 90.84,
+          "test_loss": 0.583,
+          "test_acc": 81.82,
+          "macro_f1": 61.14,
+          "weighted_f1": 82.32
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2379,
+          "train_acc": 94.48,
+          "test_loss": 0.4835,
+          "test_acc": 86.22,
+          "macro_f1": 64.23,
+          "weighted_f1": 85.61
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.1508,
+          "train_acc": 97.24,
+          "test_loss": 0.477,
+          "test_acc": 86.8,
+          "macro_f1": 65.92,
+          "weighted_f1": 86.26
+        }
+      ],
+      "checkpoint_dir": "models\\experiments\\run_3"
+    },
+    {
+      "run_id": 2,
+      "name": "Cosine Annealing Fine-Tuning (LR 3e-5)",
+      "hyperparameters": {
+        "name": "Cosine Annealing Fine-Tuning (LR 3e-5)",
+        "learning_rate": 3e-05,
+        "weight_decay": 0.02,
+        "epochs": 6,
+        "batch_size": 4,
+        "use_class_weights": true,
+        "scheduler": "cosine"
+      },
+      "composite_score": 77.9,
+      "best_accuracy": 84.16,
+      "best_weighted_f1": 83.76,
+      "best_macro_f1": 64.24,
+      "ood_f1": 76.25,
+      "training_time_seconds": 584.6,
+      "per_class_metrics": {
+        "CASTE_CERTIFICATE": {
+          "precision": 83.33,
+          "recall": 38.46,
+          "f1": 52.63,
+          "support": 13
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "precision": 98.32,
+          "recall": 98.32,
+          "f1": 98.32,
+          "support": 119
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "PROFORMA_O": {
+          "precision": 73.47,
+          "recall": 83.72,
+          "f1": 78.26,
+          "support": 43
+        },
+        "LEAVING_CERTIFICATE": {
+          "precision": 77.27,
+          "recall": 82.93,
+          "f1": 80.0,
+          "support": 82
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "precision": 78.21,
+          "recall": 74.39,
+          "f1": 76.25,
+          "support": 82
+        }
+      },
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          3,
+          5
+        ],
+        [
+          0,
+          117,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          36,
+          5,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          68,
+          11
+        ],
+        [
+          0,
+          1,
+          0,
+          11,
+          9,
+          61
+        ]
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.083,
+          "train_acc": 62.36,
+          "test_loss": 0.7446,
+          "test_acc": 70.38,
+          "macro_f1": 45.18,
+          "weighted_f1": 69.44
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.9633,
+          "train_acc": 66.25,
+          "test_loss": 0.8318,
+          "test_acc": 67.45,
+          "macro_f1": 42.03,
+          "weighted_f1": 66.03
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.8125,
+          "train_acc": 74.65,
+          "test_loss": 0.7744,
+          "test_acc": 70.67,
+          "macro_f1": 49.62,
+          "weighted_f1": 71.27
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.546,
+          "train_acc": 82.69,
+          "test_loss": 0.5862,
+          "test_acc": 80.65,
+          "macro_f1": 58.68,
+          "weighted_f1": 79.8
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.3859,
+          "train_acc": 88.96,
+          "test_loss": 0.5238,
+          "test_acc": 82.11,
+          "macro_f1": 62.13,
+          "weighted_f1": 81.77
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.2238,
+          "train_acc": 94.35,
+          "test_loss": 0.5067,
+          "test_acc": 84.16,
+          "macro_f1": 64.24,
+          "weighted_f1": 83.76
+        }
+      ],
+      "checkpoint_dir": "models\\experiments\\run_2"
+    },
+    {
+      "run_id": 1,
+      "name": "Class-Weighted Fine-Tuning (LR 2.5e-5)",
+      "hyperparameters": {
+        "name": "Class-Weighted Fine-Tuning (LR 2.5e-5)",
+        "learning_rate": 2.5e-05,
+        "weight_decay": 0.01,
+        "epochs": 6,
+        "batch_size": 4,
+        "use_class_weights": true,
+        "scheduler": "none"
+      },
+      "composite_score": 76.39,
+      "best_accuracy": 82.99,
+      "best_weighted_f1": 82.76,
+      "best_macro_f1": 61.53,
+      "ood_f1": 78.21,
+      "training_time_seconds": 588.0,
+      "per_class_metrics": {
+        "CASTE_CERTIFICATE": {
+          "precision": 37.5,
+          "recall": 46.15,
+          "f1": 41.38,
+          "support": 13
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "precision": 95.9,
+          "recall": 98.32,
+          "f1": 97.1,
+          "support": 119
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "PROFORMA_O": {
+          "precision": 76.32,
+          "recall": 67.44,
+          "f1": 71.6,
+          "support": 43
+        },
+        "LEAVING_CERTIFICATE": {
+          "precision": 76.92,
+          "recall": 85.37,
+          "f1": 80.92,
+          "support": 82
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "precision": 82.43,
+          "recall": 74.39,
+          "f1": 78.21,
+          "support": 82
+        }
+      },
+      "confusion_matrix": [
+        [
+          6,
+          1,
+          0,
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          117,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          29,
+          10,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3,
+          70,
+          6
+        ],
+        [
+          6,
+          3,
+          0,
+          6,
+          6,
+          61
+        ]
+      ],
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.0166,
+          "train_acc": 66.88,
+          "test_loss": 0.7098,
+          "test_acc": 73.02,
+          "macro_f1": 47.4,
+          "weighted_f1": 71.62
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7284,
+          "train_acc": 77.54,
+          "test_loss": 0.7054,
+          "test_acc": 75.07,
+          "macro_f1": 49.53,
+          "weighted_f1": 73.79
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6216,
+          "train_acc": 80.93,
+          "test_loss": 0.6555,
+          "test_acc": 76.54,
+          "macro_f1": 55.66,
+          "weighted_f1": 76.4
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.4315,
+          "train_acc": 87.45,
+          "test_loss": 0.5477,
+          "test_acc": 82.99,
+          "macro_f1": 62.24,
+          "weighted_f1": 82.3
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.2947,
+          "train_acc": 91.59,
+          "test_loss": 0.5866,
+          "test_acc": 82.99,
+          "macro_f1": 61.53,
+          "weighted_f1": 82.76
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.25,
+          "train_acc": 92.35,
+          "test_loss": 0.6902,
+          "test_acc": 78.59,
+          "macro_f1": 51.58,
+          "weighted_f1": 77.17
+        }
+      ],
+      "checkpoint_dir": "models\\experiments\\run_1"
+    }
+  ],
+  "best_run_id": 4,
+  "best_run_name": "Extended Cosine Schedule (LR 3.5e-5)",
+  "best_composite_score": 81.85,
+  "best_weighted_f1": 87.9,
+  "best_macro_f1": 67.75,
+  "ood_f1": 84.71,
+  "best_accuracy": 88.27
+}

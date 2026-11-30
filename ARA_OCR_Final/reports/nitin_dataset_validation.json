@@ -1,0 +1,167 @@
+{
+  "generated_at": "2026-11-30T16:24:31.597290",
+  "owner": "Nitin (Dataset Validation, CSV & Evaluation)",
+  "expected_classes": [
+    "CASTE_CERTIFICATE",
+    "CASTE_VALIDITY_CERTIFICATE",
+    "CASTE_VALIDITY_RECEIPT",
+    "PROFORMA_O",
+    "LEAVING_CERTIFICATE",
+    "UNKNOWN_OUT_OF_SCOPE"
+  ],
+  "roots": [
+    {
+      "root": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\unified_training_data",
+      "label": "unified_training_data",
+      "exists": true,
+      "total_files": 0,
+      "valid_files": 0,
+      "corrupt_or_unreadable": [],
+      "empty_files": [],
+      "unsupported_files": [],
+      "unexpected_folders": [],
+      "duplicates_within_root": [],
+      "cross_split_duplicates": [],
+      "by_class": {
+        "CASTE_CERTIFICATE": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        },
+        "PROFORMA_O": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        },
+        "LEAVING_CERTIFICATE": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "count": 0,
+          "valid": 0,
+          "pdfs_with_text": 0,
+          "scanned_or_images": 0
+        }
+      }
+    },
+    {
+      "root": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\data\\demo",
+      "label": "data/demo",
+      "exists": true,
+      "total_files": 18,
+      "valid_files": 18,
+      "corrupt_or_unreadable": [],
+      "empty_files": [],
+      "unsupported_files": [],
+      "unexpected_folders": [],
+      "duplicates_within_root": [],
+      "cross_split_duplicates": [],
+      "by_class": {
+        "CASTE_CERTIFICATE": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        },
+        "PROFORMA_O": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        },
+        "LEAVING_CERTIFICATE": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "count": 3,
+          "valid": 3,
+          "pdfs_with_text": 3,
+          "scanned_or_images": 0
+        }
+      }
+    },
+    {
+      "root": "C:\\Users\\Sahil\\.gemini\\antigravity\\scratch\\ARA_OCR_Final\\data\\eval_test_set",
+      "label": "data/eval_test_set",
+      "exists": true,
+      "total_files": 36,
+      "valid_files": 36,
+      "corrupt_or_unreadable": [],
+      "empty_files": [],
+      "unsupported_files": [],
+      "unexpected_folders": [],
+      "duplicates_within_root": [],
+      "cross_split_duplicates": [],
+      "by_class": {
+        "CASTE_CERTIFICATE": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_CERTIFICATE": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        },
+        "CASTE_VALIDITY_RECEIPT": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        },
+        "PROFORMA_O": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        },
+        "LEAVING_CERTIFICATE": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        },
+        "UNKNOWN_OUT_OF_SCOPE": {
+          "count": 6,
+          "valid": 6,
+          "pdfs_with_text": 6,
+          "scanned_or_images": 0
+        }
+      }
+    }
+  ]
+}

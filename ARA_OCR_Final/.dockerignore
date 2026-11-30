@@ -1,0 +1,20 @@
+# ARA OCR Docker build exclusions
+.venv/
+venv/
+env/
+.git/
+.pytest_cache/
+**/__pycache__/
+**/*.py[cod]
+frontend/node_modules/
+frontend/dist/
+*.db
+*.sqlite
+*.log
+data/originals/*
+!data/originals/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+unified_training_data/*/*
+!unified_training_data/*/.gitkeep
+!unified_training_data/.gitkeep
